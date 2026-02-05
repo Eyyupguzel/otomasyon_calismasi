@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T01:53:06 GMT+03:00" name="Surefire suite" finished-at="2026-02-05T01:53:31 GMT+03:00" duration-ms="25351">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T01:53:06 GMT+03:00" name="Surefire test" finished-at="2026-02-05T01:53:31 GMT+03:00" duration-ms="25351">
+      <class name="com.insider.tests.InsiderTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.insider.tests.InsiderTest@5762806e]" started-at="2026-02-05T01:53:06 GMT+03:00" name="beforeSuite" finished-at="2026-02-05T01:53:06 GMT+03:00" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.insider.tests.InsiderTest@5762806e]" started-at="2026-02-05T01:53:06 GMT+03:00" name="setUp" finished-at="2026-02-05T01:53:08 GMT+03:00" duration-ms="2367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInsiderHomePageIsOpenedAndLoaded()[pri:1, instance:com.insider.tests.InsiderTest@5762806e]" started-at="2026-02-05T01:53:08 GMT+03:00" name="testInsiderHomePageIsOpenedAndLoaded" description="Verify Insider home page is opened and all main blocks are loaded" finished-at="2026-02-05T01:53:31 GMT+03:00" duration-ms="22723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInsiderHomePageIsOpenedAndLoaded -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.insider.tests.InsiderTest@5762806e]" started-at="2026-02-05T01:53:31 GMT+03:00" name="tearDown" finished-at="2026-02-05T01:53:31 GMT+03:00" duration-ms="248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInsiderHomePageIsOpenedAndLoaded status=SUCCESS method=InsiderTest.testInsiderHomePageIsOpenedAndLoaded()[pri:1, instance:com.insider.tests.InsiderTest@5762806e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.insider.tests.InsiderTest@5762806e]" started-at="2026-02-05T01:53:31 GMT+03:00" name="afterSuite" finished-at="2026-02-05T01:53:31 GMT+03:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.insider.tests.InsiderTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

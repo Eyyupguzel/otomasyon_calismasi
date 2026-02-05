@@ -1,0 +1,10 @@
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/api/endpoints/PetEndpoints.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/api/models/Pet.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/api/utils/ApiHelper.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/pages/BasePage.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/pages/CareersPage.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/pages/HomePage.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/pages/JobsPage.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/utils/DriverManager.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/utils/ScreenshotHelper.java
+/Users/eguzel/Desktop/otomasyon-calismasi/src/main/java/com/insider/utils/SeleniumHelper.java

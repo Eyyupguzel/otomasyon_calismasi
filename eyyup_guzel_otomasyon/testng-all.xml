@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Complete Test Suite - UI and API" verbose="1" parallel="tests" thread-count="2">
+    
+    <!-- UI Tests - Chrome -->
+    <test name="UI Tests - Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.insider.tests.InsiderTest"/>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="API Tests - Pet Store">
+        <classes>
+            <class name="com.insider.tests.api.PetApiTest"/>
+        </classes>
+    </test>
+
+</suite>
